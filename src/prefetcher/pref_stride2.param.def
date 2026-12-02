@@ -1,0 +1,9 @@
+/***************************************************************************************
+ * File         : prefetcher/pref_stride2.param.def
+ * Description  : CSE220 Lab4 Part B. Parameters of the second-chance stride prefetcher.
+ *                All other settings are stridepc's (--pref_stridepc_*).
+ ***************************************************************************************/
+
+/* How many misfitting accesses in a row a trained PC may see before it retrains.
+   0 = original stridepc behaviour. */
+DEF_PARAM(pref_stride2_mismatch_limit, PREF_STRIDE2_MISMATCH_LIMIT, uns, uns, 1, )
